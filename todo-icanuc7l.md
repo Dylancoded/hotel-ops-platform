@@ -1,0 +1,31 @@
+# Project TODO
+
+- [x] Inspect the current project structure and user-facing flows
+- [x] Verify the landing page renders without runtime errors
+- [ ] Verify authentication state handling and login/logout affordances
+- [ ] Verify navigation and interactive controls across available screens
+- [x] Run type checking and automated tests
+- [x] Review browser and server logs for runtime errors
+- [x] Fix verified functional defects discovered during testing
+- [x] Re-run automated and browser checks after fixes
+- [x] Record remaining limitations and test coverage
+- [x] Verify BTD branding and color treatment are consistent across the operating system
+- [ ] Verify front office workflows and reservation actions
+- [ ] Verify rooms and housekeeping workflows, including room status updates
+- [ ] Verify restaurant/POS catalog, cart, payment, and receipt flow
+- [ ] Verify stores, inventory, procurement, suppliers, purchase requests, and transfers
+- [ ] Verify accounts/finance folios, payments, expenses, and reporting views
+- [ ] Verify administration, user access, module controls, and security flows
+- [ ] Verify AI reporting assistant behavior and scoped-data handling
+- [x] Fix front-office reservation creation so the default departure occurs after arrival
+- [ ] Exercise login/logout affordances in the live UI or document the available entry point
+- [ ] Interactively test navigation, selectors, drawers/dialogs, and representative action buttons
+- [ ] Run an AI reporting request and verify authenticated versus unauthenticated behavior and scope handling
+- [x] Fix duplicate React keys in repeated operational metric cards
+- [x] Add or expose a clear sign-in entry point from the unauthenticated BTD preview
+- [x] Use the authenticated user identity in the greeting and profile footer instead of always showing Maya Chen
+- [ ] Configure a BTD hotel organization and property with authorized operational records before validating live mutations end to end
+- [ ] Re-test authenticated room, reservation, POS, inventory, procurement, finance, administration, and scoped AI mutations against non-empty hotel data
+- [ ] Add and test a visible logout control without exposing session credentials
+- [ ] Interactively test the property and hotel-account selectors
+- [ ] Re-verify authenticated scoped AI reporting after a permitted hotel scope exists

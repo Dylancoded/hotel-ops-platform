@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1787746149627,
+      "tag": "0000_sweet_marvex",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1787747849221,
+      "tag": "0001_amusing_inhumans",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1787748464673,
+      "tag": "0002_cultured_millenium_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1787748655532,
+      "tag": "0003_right_nebula",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1787749668687,
+      "tag": "0004_young_prodigy",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1787753482198,
+      "tag": "0005_dashing_sabretooth",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1787753655499,
+      "tag": "0006_spotty_goblin_queen",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1793102230522,
+      "tag": "0007_slim_stryfe",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1794311852773,
+      "tag": "0008_local_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1794313937857,
+      "tag": "0009_remove_oauth_identity",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `rooms` MODIFY COLUMN `status` enum('ready','occupied','dirty','inspect','in_service','out_of_order') NOT NULL DEFAULT 'ready';

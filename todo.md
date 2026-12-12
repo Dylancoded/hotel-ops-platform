@@ -1,0 +1,87 @@
+# Project TODO
+
+- [x] Establish multi-property workspace vocabulary, roles, permissions, and selected-property context
+- [x] Create responsive dashboard shell for mobile, desktop, and POS-terminal touch use
+- [x] Add operational navigation for Overview, Front Desk, Rooms, Housekeeping, POS, Procurement, Stores, Finance, and Reports
+- [x] Implement operational dashboard cards and cross-property summary views
+- [x] Implement reservations, arrivals/departures, guest profiles, room assignment, check-in, and check-out workspace views
+- [x] Implement housekeeping room-status board and room-readiness workflow
+- [x] Implement touch-friendly POS sales cart, payment flow, receipts, and sales summary view
+- [x] Implement suppliers, purchase requests, purchase orders, goods receiving, stock issues, stock transfers, and inventory balances
+- [x] Implement charges, payments, guest folios, daily revenue, expense tracking, and financial reports
+- [x] Add responsive breakpoints and touch-friendly controls for phone, desktop, and POS terminal layouts
+- [x] Add Vitest coverage for core workspace behavior and data helpers
+- [x] Run type checks, tests, and visual verification across desktop and mobile breakpoints
+- [x] Save the completed project checkpoint and deliver the workspace version to the user
+- [x] Reframe product messaging and workspace structure for hotel customers evaluating a commercial SaaS
+- [x] Add tenant/account-level context distinct from property context for hotel groups and independent hotels
+- [x] Add sellable-product onboarding, plan/readiness cues, and configurable feature-module framing
+- [x] Ensure customer-facing terminology supports hotel onboarding, deployment, and reusable configuration
+- [x] Add secure password-management flows: set/change/reset password with existing OAuth sign-in and session controls
+- [x] Implement real tenant/account and property context models with RBAC and permission enforcement
+- [x] Replace hardcoded dashboard/demo data with data-backed queries and selected-property/group summaries
+- [x] Convert placeholder module panels into distinct workspaces/routes for Front Desk, Rooms, Housekeeping, POS, Procurement, Stores, Finance, and Reports
+- [x] Add customer onboarding/configuration flows for hotel accounts and first-property setup
+
+- [x] Add secure password-management flows: set/change/reset password with existing OAuth sign-in and session controls
+- [x] Add organization-level user administration for inviting, suspending/reactivating, and assigning roles to customer users
+- [x] Integrate an AI reporting assistant for natural-language operational and financial reporting queries
+- [x] Scope AI answers to the active hotel account, selected property or group view, and the user’s role permissions
+- [x] Add suggested reporting prompts, answer states, and safe fallback messaging for unsupported or unavailable data
+- [x] Add tests for AI reporting request validation and property-scope handling
+- [x] Apply the confirmed product name “BTS Operating System” consistently across branding, metadata, workspace copy, and AI reporting assistant language (superseded by corrected BTD naming)
+- [x] Correct all BTS references to the confirmed product name “BTD Operating System” across branding, metadata, workspace copy, and AI assistant language
+- [x] Integrate the supplied BTDLOGO.png asset and align the workspace palette with vivid magenta, orange, violet, black, and gold brand colors
+- [x] Update global theme tokens in client/src/index.css to reflect the BTD magenta, orange, violet, black, and gold palette
+- [x] Apply the BTD palette consistently across workspace shell, module views, AI assistant, badges, charts, and action states, then re-verify visually
+- [x] Complete BTD palette token coverage in client/src/index.css, including dark-theme accent, sidebar, chart, and ring tokens
+- [x] Audit Home.tsx for leftover non-BTD link, badge, status, action, and assistant colors
+- [x] Re-run visual verification on the overview, a module route, and the open AI assistant state after the palette audit
+- [x] Add explicit dark-theme chart token overrides for --chart-1 through --chart-5 in client/src/index.css
+- [x] Finish the Home.tsx color audit for assistant drawer, overlays, borders, links, status chips, and action surfaces
+- [x] Complete the Home.tsx BTD palette audit by replacing remaining legacy or neutral colors in overlays, dropdown hovers, action buttons, status/action cards, and assistant-adjacent surfaces
+- [x] Re-run screenshots for overview, module route, and assistant-open state after the final Home.tsx palette cleanup
+- [x] Finish the Home.tsx BTD palette audit by replacing remaining neutral header, action-button, status-card, and assistant-surface colors with approved BTD brand colors
+- [x] Re-run screenshots for overview, module route, and assistant-open state after the final palette cleanup is actually complete
+- [x] Finish the Home.tsx BTD palette audit by replacing remaining neutral or legacy header, search, meta-text, status-card, assistant, and toast colors with the approved BTD brand palette
+- [x] Re-run screenshots for overview, one module route, and the assistant-open state only after the final palette cleanup is fully complete and consistent
+- [x] Finish the Home.tsx BTD palette audit by replacing remaining neutral or legacy header, search, meta-text, status-card, assistant, and toast styles with the approved BTD palette
+- [x] Re-run screenshots for overview, one module route, and the assistant-open state after the palette cleanup is actually complete and consistent
+- [x] Finish the Home.tsx palette audit by removing remaining legacy or neutral colors and dividers, including MetricCard trend/status treatments and leftover non-BTD text and border colors
+- [x] Re-run screenshots for overview, one module route, and the assistant-open state only after the final palette cleanup is fully complete and consistent
+- [x] Apply selected account/property context consistently across overview and module queries with explicit account and property selector behavior
+- [x] Add a separate Housekeeping navigation route and workspace
+- [x] Replace remaining hardcoded overview and module data with database-backed scoped summaries for authenticated hotel scopes; retain clearly labeled preview-only values for signed-out visitors
+- [x] Add front-desk workflows for guest profiles, room assignment, check-in, and check-out
+- [x] Add room-status mutations and housekeeping actions for clean, inspect, service, and readiness progression
+- [x] Implement persisted POS orders, payment handling, receipts, and sales summaries
+- [x] Complete procurement and stores workflows for suppliers, purchase requests, goods receiving, stock issues, and transfers
+- [x] Implement detailed finance workflows for charges, folios, payments, expenses, and financial reports
+- [x] Enforce RBAC consistently in backend procedures and client navigation/actions based on membership role
+- [x] Enforce report-module RBAC on ai.reporting and add tests proving unauthorized roles cannot access scoped reporting answers
+- [x] Add explicit BTD account selection behavior and thread selected organization/property scope through overview and module queries
+- [x] Expand housekeeping actions to explicit clean, inspect, service, and out-of-order/readiness transitions
+- [x] Add live POS sales-summary/history queries and UI for persisted orders and receipts
+- [x] Add a procedure-level Vitest proving ai.reporting rejects an authenticated user whose role lacks Reports access
+- [x] Add a positive-path ai.reporting test for an authorized reports-capable role within a permitted organization/property scope
+- [x] Apply module-level RBAC guards to all BTD hotel read procedures for dashboard, rooms, reservations, inventory, procurement, finance, and POS
+- [x] Block unauthorized direct BTD route access with a clear forbidden state or safe redirect based on selected membership role
+- [x] Add Vitest coverage proving unauthorized roles cannot call restricted finance, procurement, stores, or front-desk procedures directly
+- [x] Implement a complete BTD password-reset initiation path that securely exposes a one-time reset token to the authenticated requester and verify it end to end
+- [x] Add explicit BTD organization-user role assignment/update procedures and Administration UI controls for member role changes
+- [x] Add tests covering password-reset initiation exposure and allowed/forbidden organization role-management actions
+- [x] Implement and verify a Stores UI flow for property-to-property stock transfers using hotel.transferInventory, including source item, destination property, quantity, success/error states, and inventory refresh
+- [x] Add finance detail queries and UI for guest folios, posted charges, payment history/reconciliation, and property/group financial reports, replacing static checklist/report placeholders with data-backed views and loading/empty/error states
+- [x] Add a finance payment workflow for guest folios to post or settle payments and update folio balances with scoped authorization
+- [x] Add explicit loading and error states to finance detail, finance summary, and report dashboard queries
+- [x] Replace report-card placeholder actions with actionable property/group financial report views
+- [x] Add Vitest coverage for finance folio settlement authorization and payment input validation
+- [x] Persist tenant/property module enablement settings and make Administration module controls update and reflect those settings
+- [x] Clearly label signed-out POS catalog items as BTD preview data and audit other preview-only module values for explicit labeling
+- [x] Add property-level module enablement overrides and Administration controls alongside tenant defaults
+- [x] Audit all signed-out preview values across module surfaces and label any remaining sample content explicitly
+- [x] Enforce persisted tenant/property module enablement in BTD navigation and module access behavior
+- [x] Add an explicit BTD preview-mode label to the signed-out Overview sample content
+- [x] Make module-settings reads safe for non-administration authenticated users without forbidden requests
+- [x] Enforce disabled tenant/property modules in backend module procedures, not only client navigation
+- [x] Add Vitest coverage for disabled-module blocking and non-admin module-settings access

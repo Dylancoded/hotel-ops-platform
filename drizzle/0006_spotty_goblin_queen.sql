@@ -1,0 +1,1 @@
+ALTER TABLE `organizationModules` ADD `propertyId` int;
